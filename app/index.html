@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealScope — Black Friday deals, ranked by value</title>
+<meta name="description" content="160 Black Friday & Cyber Monday deals ranked by value: discount, savings and a real-deal signal. Search and filter by category, store and discount.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand-row">
+    <a class="brand" href="#/">Deal<span>Scope</span></a>
+    <span class="tagline">Black Friday 2026 · deals ranked by real value</span>
+  </div>
+  <div class="controls">
+    <input id="search" type="search" placeholder="Search 160 deals — try “headphones” or “LEGO”" autocomplete="off">
+    <select id="sort" aria-label="Sort by">
+      <option value="score">Sort: Value score</option>
+      <option value="discount">Sort: Discount %</option>
+      <option value="savings">Sort: Savings $</option>
+      <option value="price">Sort: Price (low first)</option>
+    </select>
+  </div>
+  <div class="controls">
+    <select id="store" aria-label="Filter by store"><option value="">All stores</option></select>
+    <select id="category" aria-label="Filter by category"><option value="">All categories</option></select>
+    <div class="discount-filter" role="group" aria-label="Minimum discount">
+      <label for="minDiscount">Min discount</label>
+      <input id="minDiscount" type="range" min="0" max="80" step="5" value="0">
+      <output id="minDiscountOut">Any</output>
+    </div>
+  </div>
+</header>
+<main id="app"></main>
+<footer>
+  <p>160 deals, each checked against a real store listing and ranked by value: the discount, the absolute savings, and a <strong>signal</strong> that says whether a deal is really a deal.</p>
+  <p>Sources: the public make.fun deals board (make.fun/api/deals-site/deals), precomputed into static data on Nov 28–29, 2026. No network request is made when browsing.</p>
+</footer>
+</body>
+</html>
